@@ -1,3 +1,7 @@
+## Explanation
+
+This document describes the Redux store inside the React frontend.
+
 ```
 store = {
   session: {},
