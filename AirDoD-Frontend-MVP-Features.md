@@ -18,3 +18,12 @@ Possible future features:
 5. Bonus: Messaging
 6. Bonus: User/Host profiles
 7. Bonus: AWS/S3 Image Upload
+
+### Other requirements:
+
+Front-end must be built with the following for every feature:
+* React
+* Redux (with normalized data!)
+* CSS
+* FontAwesome for icons (cannot use Material UI)
+* Google Fonts for fonts
