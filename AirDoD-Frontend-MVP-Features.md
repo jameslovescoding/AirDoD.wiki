@@ -19,7 +19,7 @@ Possible future features:
 6. Bonus: User/Host profiles
 7. Bonus: AWS/S3 Image Upload
 
-### Other requirements:
+## Other requirements:
 
 Front-end must be built with the following for every feature:
 * React
