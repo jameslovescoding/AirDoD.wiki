@@ -1,6 +1,6 @@
 ## Explanation
 
-This document describes the Redux store inside the React frontend.
+This document describes the Redux state in the Redux store inside the React frontend.
 
 ```
 store = {
