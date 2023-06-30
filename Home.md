@@ -7,17 +7,13 @@ The website is hosted on Render: [https://airdod.onrender.com](https://airdod.on
 This project uses the following major tools and technologies:
 * JavaScript
 * Node
-* Express: router, middleware and validation
+* Express
 * SQL
-* Sequelize: 
-a ORM (object relational mapper) for variety of SQL, provides migration, model and seeds functions.
+* Sequelize
 * SQLite3 and Postgres
-* React: 
-currently most popular frontend library
-* Redux: 
-a global state management plug in for React, provides single source of truth, one directional data flow
-* Thunk: 
-provides convenient async logic in Redux
+* React
+* Redux
+* Thunk
 * npm
 
 Other tools and technologies:
