@@ -9,11 +9,15 @@ This project uses the following major tools and technologies:
 * Node
 * Express: router, middleware and validation
 * SQL
-* Sequelize: a ORM (object relational mapper) for variety of SQL, provides migration, model and seeds functions.
+* Sequelize: 
+a ORM (object relational mapper) for variety of SQL, provides migration, model and seeds functions.
 * SQLite3 and Postgres
-* React: currently most popular frontend library
-* Redux: a global state management plug in for React, provides single source of truth, one directional data flow
-* Thunk: provides convenient async logic in Redux
+* React: 
+currently most popular frontend library
+* Redux: 
+a global state management plug in for React, provides single source of truth, one directional data flow
+* Thunk: 
+provides convenient async logic in Redux
 * npm
 
 Other tools and technologies:
