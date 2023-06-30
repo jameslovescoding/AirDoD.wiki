@@ -1,0 +1,1 @@
+![AirDoD Backend Database Schema](https://github.com/jameslovescoding/AirDoD/blob/main/images/airbnb_dbdiagram.png)
