@@ -16,7 +16,7 @@ store = {
       // These optional ordered lists are for you to be able to 
       // store an order in which you want your data displayed.
       // you can do this on the frontend instead of in your 
-      // slice is state which is why it is optional.
+      // slice's state which is why it is optional.
       optionalOrderedList: [],
     },
     // Notice singleSpot has more data that the allSpots slice. 
