@@ -18,7 +18,7 @@ Notice singleSpot has more data that the allSpots slice. Review your API Docs fo
 
 Again the idea here is two have separate slices for the different data responses you receive from your routes. For example, you could use each of these slices specifically for the component you are dealing with on the frontend. When on a single spot, use the spot slice. When on the user's reviews, use the user slice.
 
-### under bookings
+### spot and user under bookings
 
 Note here that your responses can actually be different here as well.
 HINT: What information should you see if you own this spot? (Refer to API Docs).
