@@ -14,6 +14,15 @@ These optional ordered lists are for you to be able to store an order in which y
 
 Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
 
+### spot and user under reviews
+
+Again the idea here is two have separate slices for the different data responses you receive from your routes. For example, you could use each of these slices specifically for the component you are dealing with on the frontend. When on a single spot, use the spot slice. When on the user's reviews, use the user slice.
+
+### under bookings
+
+Note here that your responses can actually be different here as well.
+HINT: What information should you see if you own this spot? (Refer to API Docs).
+
 ```
 store = {
   session: {},
@@ -32,12 +41,7 @@ store = {
       },
     },
   },
-  // Again the idea here is two have separate slices for the 
-  // different data responses you receive from your routes.
-  // For example, you could use each of these slices specifically 
-  // for the component you are dealing with on the frontend.
   reviews: {
-    // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
         reviewData,
@@ -48,7 +52,6 @@ store = {
       },
       optionalOrderedList: [],
     },
-    // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
         reviewData,
@@ -73,10 +76,6 @@ store = {
       },
       optionalOrderedList: [],
     },
-    // Note here that your responses can 
-    // actually be different here as well.
-    // HINT: What information should you see if 
-    // you own this spot? (Refer to API Docs).
     spot: {
       [bookingId]: {
         bookingData,
