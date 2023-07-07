@@ -20,3 +20,23 @@ npm run sequelize --prefix backend db:migrate &&
 npm run sequelize --prefix backend db:seed:all
 
 ```
+
+To access the backend Postgres database, go to render dashboard and enter the database service. Find the PSQL Command in "Info" tab and paste it to the terminal.
+
+Use the following command to get all lists of schemas.
+
+```
+\dn
+```
+
+Use the following command to get all lists of tables within the schema.
+
+```
+\dt airdod_schema.*
+```
+
+Use the following command to drop the schema to reset the database.
+
+```
+DROP SCHEMA airdod_schema CASCADE
+```
