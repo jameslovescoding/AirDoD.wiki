@@ -1,8 +1,8 @@
-# Web service setup
+## Web service setup
 
 We are using Render's web service, with Node runtime, and hosted in Ohio.
 
-## Environment Variables
+### Environment Variables
 
 We need the following environment variables:
 
@@ -12,7 +12,7 @@ We need the following environment variables:
 * NODE_ENV = "production"
 * SCHEMA = "airdod_schema"
 
-## Build command
+### Build command
 
 To run database migration and seed at build, use the following build command:
 
@@ -37,36 +37,36 @@ npm run sequelize --prefix backend db:seed:all
 
 ```
 
-## Start Command
+### Start Command
 
 ```
 npm start
 ```
 
-## Auto-Deploy 
+### Auto-Deploy 
 
 This one should be set to Yes
 
-# Database service
+## Database service
 
 We are using PostgreSQL version 15, located in Ohio.
  
 
 To access the backend Postgres database, go to render dashboard and enter the database service. Find the PSQL Command in "Info" tab and paste it to the terminal.
 
-## Use the following command to get all lists of schemas.
+### Use the following command to get all lists of schemas.
 
 ```
 \dn
 ```
 
-## Use the following command to get all lists of tables within the schema.
+### Use the following command to get all lists of tables within the schema.
 
 ```
 \dt airdod_schema.*
 ```
 
-## Use the following command to drop the schema to reset the database.
+### Use the following command to drop the schema to reset the database.
 
 ```
 DROP SCHEMA airdod_schema CASCADE;
