@@ -43,7 +43,9 @@ npm run sequelize --prefix backend db:seed:all
 npm start
 ```
 
-## Auto-Deploy should set to Yes
+## Auto-Deploy 
+
+This one should be set to Yes
 
 # Database service
 
