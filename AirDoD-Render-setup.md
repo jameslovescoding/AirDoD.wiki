@@ -6,11 +6,11 @@ We are using Render's web service, with Node runtime, and hosted in Ohio.
 
 We need the following environment variables:
 
-* DATABASE_URL=<the internal URL of Postgres >
-* JWT_EXPIRES_IN=<the expiration duration for the token in seconds, I use 604800>
-* JWT_SECRET=<the secret key for JSON web token>
-* NODE_ENV=production
-* SCHEMA=airdod_schema
+* DATABASE_URL = "the internal URL of Postgres"
+* JWT_EXPIRES_IN = "the expiration duration for the token in seconds, I use 604800"
+* JWT_SECRET = "the secret key for JSON web token"
+* NODE_ENV = "production"
+* SCHEMA = "airdod_schema"
 
 ## Build command
 
