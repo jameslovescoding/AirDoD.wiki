@@ -38,7 +38,7 @@ Use the following command to get all lists of tables within the schema.
 Use the following command to drop the schema to reset the database.
 
 ```
-DROP SCHEMA airdod_schema CASCADE
+DROP SCHEMA airdod_schema CASCADE;
 ```
 
 After dropping the schema, you can rebuild the restart the web service.
